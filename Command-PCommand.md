@@ -63,14 +63,14 @@ ParrotX 目前提供了两个模板命令类，均已实现 PCommand 接口，�
 该类可以处理并发送插件帮助信息，在不带有参数时发送插件帮助信息，在带有参数时会视为获取指定子命令的帮助信息，通过调用对应 `PCommand` 类中的 `getHelp()` 方法获取。
 
 - 参数：
-  - _plugin_ 插件的 PPlugin 主类对象，该类需要 PPlugin 对象以调用 `I18n` 语言工具或获取 `CommandHandler` 类对象以获取对应的子命令 
+  - `plugin` 插件的 PPlugin 主类对象，该类需要 PPlugin 对象以调用 `I18n` 语言工具或获取 `CommandHandler` 类对象以获取对应的子命令 
  `PCommand` 对象。
-  - _perm_ 执行此子命令所需的权限节点。
+  - `perm` 执行此子命令所需的权限节点。
 
 #### ReloadCommand(PPlugin plugin, String perm)
 
 该类可以处理重载动作，具体实现为调用 PPlugin 主类对象中的 `init()` 方法。
 
 - 参数：
-  - _plugin_ 插件的 PPlugin 主类对象，该类需要 PPlugin 对象以调用 `I18n` 语言工具或调用 PPlugin 主类对象中的 `init()` 方法。
-  - _perm_ 执行此子命令所需的权限节点。
+  - `plugin` 插件的 PPlugin 主类对象，该类需要 PPlugin 对象以调用 `I18n` 语言工具或调用 PPlugin 主类对象中的 `init()` 方法。
+  - `perm` 执行此子命令所需的权限节点。
