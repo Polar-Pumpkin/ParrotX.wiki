@@ -16,6 +16,6 @@ ParrotX 提供了一个接口用于子命令的实现，
 
 - - -
 
-### 相关资料：
+### 相关资料
 - [[UD]更方便，更快捷的命令注册方式](https://www.mcbbs.net/thread-716349-1-1.html) - 魂葬
 - [[基础插件教程][Bukkit]让插件命令支持Tab自动补全](https://www.mcbbs.net/thread-818199-1-1.html) - gooding300
